@@ -50,5 +50,9 @@ Software should also set the SAA505x character set bits in the basic hashstring 
 
 The data is only valid when page function and coding values are zero (basic Level 1 Teletext page). It's highly unlikely that a hashstring would or even could be used for other page functions, but the field is included for completeness.
 
+##### X284 - Packet X/28/4 enhancement data
+As X280 but the sixteen 12-bit RGB values apply to CLUTs 0 and 1. CLUT 1 entry 0 is always transparent so the corresponding RGB value should be ignored.
+If both X280 and X284 are present X280 takes precedence for all but the colour map entry coding.
+
 ##### zx - zxnet editor settings
 Reserved for internal use by zxnet.co.uk/teletext/editor.
