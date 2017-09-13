@@ -22,7 +22,7 @@ A valid teletext magazine and page number encoded as three hexadecimal digits.
 Teletext page header control bits C4-C14 in hexadecimal. The bit positions are equivalent to those of the Page Status field in the [MRG systems TTI format](http://teastop.co.uk/vbit-pi/pdf/ttiformat.pdf).
 
 ##### SC - Page subcode
-A valid teletext subpage/subcode number in hexadecimal.
+A valid teletext subpage/subcode number in hexadecimal. Leading zeros may be omitted.
 
 ##### X270 - Editorial linking
 Packet X/27/0 data for editorial linking (Fastext) as defined in section 9.6.1 of [ETS 300 706](http://www.etsi.org/deliver/etsi_i_ets/300700_300799/300706/01_60/ets_300706e01p.pdf). 6 groups of 7 hexadecimal digits for the page number and subcode of a link (MPPSSSS), followed by the link control nibble. *Note: the magazine digits here are absolute values 1-8.*
