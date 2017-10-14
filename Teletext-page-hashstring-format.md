@@ -24,6 +24,12 @@ Teletext page header control bits C4-C14 in hexadecimal. The bit positions are e
 ##### SC - Page subcode
 A valid teletext subpage/subcode number in hexadecimal. Leading zeros may be omitted.
 
+##### X26 - Local enhancement data and object definitions
+Packet X/26 enhancement triplet data as defined in section 12.3 of [ETS 300 706](http://www.etsi.org/deliver/etsi_i_ets/300700_300799/300706/01_60/ets_300706e01p.pdf).
+Each 18 bit triplet is encoded as three base64 digits using the [RFC 4648 URL and Filename Safe Alphabet](https://tools.ietf.org/html/rfc4648#section-5). Within each three digits the eighteen bits are arranged with the most significant in the first digit and the least significant in the last. e.g the triplet `0x7829` is encoded `Hgp`
+Packet designation codes are omitted and the string need not be padded to a whole multiple of 13 triplets.
+The string must be a multiple of 3 characters long.
+
 ##### X270 - Editorial linking
 Packet X/27/0 data for editorial linking (Fastext) as defined in section 9.6.1 of [ETS 300 706](http://www.etsi.org/deliver/etsi_i_ets/300700_300799/300706/01_60/ets_300706e01p.pdf). 6 groups of 7 hexadecimal digits for the page number and subcode of a link (MPPSSSS), followed by the link control nibble. *Note: the magazine digits here are absolute values 1-8.*
 
