@@ -19,7 +19,7 @@ The creation of new key=value pairs should be coordinated between the authors of
 A valid teletext magazine and page number encoded as three hexadecimal digits.
 
 ##### PS - Page status
-Teletext page header control bits C4-C14 in hexadecimal. The bit positions are equivalent to those of the Page Status field in the [MRG systems TTI format](http://teastop.co.uk/vbit-pi/pdf/ttiformat.pdf).
+Teletext page header control bits C4-C14 in hexadecimal. The bit positions are equivalent to those of the Page Status field in the [MRG systems TTI format](https://zxnet.co.uk/teletext/documents/ttiformat.pdf).
 
 ##### SC - Page subcode
 A valid teletext subpage/subcode number in hexadecimal. Leading zeros may be omitted.
