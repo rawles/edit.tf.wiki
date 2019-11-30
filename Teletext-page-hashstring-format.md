@@ -24,6 +24,9 @@ Teletext page header control bits C4-C14 in hexadecimal. The bit positions are e
 ##### SC - Page subcode
 A valid teletext subpage/subcode number in hexadecimal. Leading zeros may be omitted.
 
+##### X25 - Packet data for row 25
+40 7-bit characters encoded as 47 base64 digits in the same manner as the 25 main page rows.
+
 ##### X26 - Local enhancement data and object definitions
 Packet X/26 enhancement triplet data as defined in section 12.3 of [ETS 300 706](http://www.etsi.org/deliver/etsi_i_ets/300700_300799/300706/01_60/ets_300706e01p.pdf).
 Each 18 bit triplet is encoded as three base64 digits using the [RFC 4648 URL and Filename Safe Alphabet](https://tools.ietf.org/html/rfc4648#section-5). Within each three digits the eighteen bits are arranged with the most significant in the first digit and the least significant in the last. e.g the triplet `0x7829` is encoded `Hgp`
