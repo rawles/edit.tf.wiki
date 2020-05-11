@@ -21,6 +21,9 @@ A valid teletext magazine and page number encoded as three hexadecimal digits.
 ##### PS - Page status
 Teletext page header control bits C4-C14 in hexadecimal. The bit positions are equivalent to those of the Page Status field in the [MRG systems TTI format](https://zxnet.co.uk/teletext/documents/ttiformat.pdf).
 
+##### RE - Region
+Character set "region" corresponding to the high four bits of the Default G0 and G2 Character Set Designation. Encoded as a single hexadecimal digit.
+
 ##### SC - Page subcode
 A valid teletext subpage/subcode number in hexadecimal. Leading zeros may be omitted.
 
@@ -54,7 +57,7 @@ Packet X/27/0 data for editorial linking (Fastext) as defined in section 9.6.1 o
 | Black Background Colour Substitution | 0 or 1 |
 | Colour Table Re-mapping for use with Spacing Attributes | One digit (0 - 7) |
 
-The page header control bits C12-C14 in a PS key should be kept synchronised with the value of *Default G0 and G2 Character Set Designation and National Option Selection*.
+The page header control bits C12-C14 in a PS key and character set region in an RE key should be kept synchronised with the value of *Default G0 and G2 Character Set Designation and National Option Selection*.
 Software should also set the SAA505x character set bits in the basic hashstring to a relevant value where possible.
 
 The data is only valid when page function and coding values are zero (basic Level 1 Teletext page). It's highly unlikely that a hashstring would or even could be used for other page functions, but the field is included for completeness.
