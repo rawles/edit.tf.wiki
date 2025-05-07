@@ -20,6 +20,19 @@ A valid teletext magazine and page number encoded as three hexadecimal digits.
 
 ##### PS - Page status
 Teletext page header control bits C4-C14 in hexadecimal. The bit positions are equivalent to those of the Page Status field in the [MRG systems TTI format](https://zxnet.co.uk/teletext/documents/ttiformat.pdf).
+  | Bit | Meaning |
+  | --- | --- |
+  | 0 | Newsflash (C5) |
+  | 1 | Subtitle (C6) |
+  | 2 | Supress Header (C7) |
+  | 3 | Update (C8) |
+  | 4 | Interrupted Sequence (C9) |
+  | 5 | Inhibit Display (C10) |
+  | 6 | Serial Magazine (C11) |
+  | 7-9 | National Option Character Subset (C12-C14) |
+  | 10-13 | Ignored |
+  | 14 | Erase Page (C4) |
+  | 15 | Ignored |
 
 ##### RE - Region
 Character set "region" corresponding to the high four bits of the Default G0 and G2 Character Set Designation. Encoded as a single hexadecimal digit.
